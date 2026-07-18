@@ -1,0 +1,115 @@
+spawn java -cp build/classes com.library.Main
+Book 'The Great Gatsby' added to the library.
+Book '1984' added to the library.
+Book 'To Kill a Mockingbird' added to the library.
+Book 'The Lord of the Rings' added to the library.
+
+--- Library Management System Menu ---
+1. Add New Book
+2. List All Books
+3. Borrow a Book
+4. Return a Book
+5. Process Returned Book
+6. List Currently Borrowed Books
+0. Exit System
+Enter your choice: 1
+Enter title: The Hobbit
+Enter author: J.R.R. Tolkien
+Enter ISBN: 978-0345339683
+Book 'The Hobbit' added to the library.
+
+--- Library Management System Menu ---
+1. Add New Book
+2. List All Books
+3. Borrow a Book
+4. Return a Book
+5. Process Returned Book
+6. List Currently Borrowed Books
+0. Exit System
+Enter your choice: 2
+
+--- All Books in Library ---
+Book: The Great Gatsby by F. Scott Fitzgerald (ISBN: 978-0743273565) - Borrowed: false
+Book: 1984 by George Orwell (ISBN: 978-0451524935) - Borrowed: false
+Book: To Kill a Mockingbird by Harper Lee (ISBN: 978-0061120084) - Borrowed: false
+Book: The Lord of the Rings by J.R.R. Tolkien (ISBN: 978-0618053267) - Borrowed: false
+Book: The Hobbit by J.R.R. Tolkien (ISBN: 978-0345339683) - Borrowed: false
+--------------------------
+
+--- Library Management System Menu ---
+1. Add New Book
+2. List All Books
+3. Borrow a Book
+4. Return a Book
+5. Process Returned Book
+6. List Currently Borrowed Books
+0. Exit System
+Enter your choice: 3
+Enter ISBN of book to borrow: 978-0345339683
+Book 'The Hobbit' borrowed successfully.
+
+--- Library Management System Menu ---
+1. Add New Book
+2. List All Books
+3. Borrow a Book
+4. Return a Book
+5. Process Returned Book
+6. List Currently Borrowed Books
+0. Exit System
+Enter your choice: 6
+
+--- Currently Borrowed Books (Last Borrowed First) ---
+Book: The Hobbit by J.R.R. Tolkien (ISBN: 978-0345339683) - Borrowed: true
+-----------------------------------------------------
+
+--- Library Management System Menu ---
+1. Add New Book
+2. List All Books
+3. Borrow a Book
+4. Return a Book
+5. Process Returned Book
+6. List Currently Borrowed Books
+0. Exit System
+Enter your choice: 4
+Enter ISBN of book to return: 978-0345339683
+Book 'The Hobbit' added to return queue.
+
+--- Library Management System Menu ---
+1. Add New Book
+2. List All Books
+3. Borrow a Book
+4. Return a Book
+5. Process Returned Book
+6. List Currently Borrowed Books
+0. Exit System
+Enter your choice: 5
+Book 'The Hobbit' processed and returned to library.
+
+--- Library Management System Menu ---
+1. Add New Book
+2. List All Books
+3. Borrow a Book
+4. Return a Book
+5. Process Returned Book
+6. List Currently Borrowed Books
+0. Exit System
+Enter your choice: 2
+
+--- All Books in Library ---
+Book: The Great Gatsby by F. Scott Fitzgerald (ISBN: 978-0743273565) - Borrowed: false
+Book: 1984 by George Orwell (ISBN: 978-0451524935) - Borrowed: false
+Book: To Kill a Mockingbird by Harper Lee (ISBN: 978-0061120084) - Borrowed: false
+Book: The Lord of the Rings by J.R.R. Tolkien (ISBN: 978-0618053267) - Borrowed: false
+Book: The Hobbit by J.R.R. Tolkien (ISBN: 978-0345339683) - Borrowed: false
+--------------------------
+
+--- Library Management System Menu ---
+1. Add New Book
+2. List All Books
+3. Borrow a Book
+4. Return a Book
+5. Process Returned Book
+6. List Currently Borrowed Books
+0. Exit System
+Enter your choice: 0
+Exiting Library Management System. Goodbye!
